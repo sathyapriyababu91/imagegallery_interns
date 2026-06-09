@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>imagegallery</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>Image Gallery</h1>
+        <p>Explore beautiful Collections..</p>
+    </header>
+
+    <nav class="filter-nav">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="travel">Travel</button>
+        <button class="filter-btn" data-filter="animals">Animals</button>
+
+    </nav>
+    <!--Gallery-->
+    <main class="gallery-container">
+        <div class="gallery-item active" data-category="nature">
+            <img src="https://i.pinimg.com/736x/f3/98/c9/f398c930f8fbbfe6609930bf2b5681d2.jpg" alt="Nature">
+            <div class="caption">Beautiful Waterfall</div>
+
+        </div>
+        <div class="gallery-item" data-category="nature">
+            <img src="https://i.pinimg.com/736x/ef/87/c3/ef87c37abff0d24f000ade234a920650.jpg" alt="Nature">
+            <div class="caption">Beautiful Waterfall</div>
+        </div>
+
+        <div class="gallery-item" data-category="nature">
+            <img src="https://i.pinimg.com/736x/f5/51/e2/f551e26c35ed15b068ccdc182c6c22d7.jpg" alt="Nature">
+            <div class="caption">Beautiful Waterfall</div>
+        </div>
+        <div class="gallery-item" data-category="nature">
+            <img src="https://i.pinimg.com/736x/c2/86/1f/c2861f33ebf8f1fe20d2489179eda0d9.jpg" alt="Nature">
+            <div class="caption">Beautiful Waterfall</div>
+        </div>
+
+        <div class="gallery-item" data-category="nature">
+
+            <img src="https://i.pinimg.com/736x/13/11/73/13117377f30997af8380f9679a0a73e9.jpg" alt="Nature">
+            <div class="caption">Beautiful Waterfall</div>
+        </div>
+
+
+        <div class="gallery-item" data-category="travel">
+            <img src="https://i.pinimg.com/736x/67/c9/3e/67c93e7f7830cc5398051875f3c7c0cb.jpg" alt="Travel">
+            <div class="caption">Ancient Temple Architecture</div>
+        </div>
+        <div class="gallery-item" data-category="travel">
+
+            <img src="https://i.pinimg.com/736x/cb/ea/97/cbea974d1bbaae638234e3d1e1360568.jpg" alt="Travel">
+        <div class="caption">Cultural Heritage Site</div>
+        </div>
+        <div class="gallery-item" data-category="travel">
+
+            <img src="https://i.pinimg.com/736x/62/d9/3c/62d93c379888bddba507e6e3e960178b.jpg" alt="Travel">
+        <div class="caption">Lotus Temple</div>
+        </div>
+        <div class="gallery-item" data-category="travel">
+
+            <img src="https://i.pinimg.com/736x/13/71/fd/1371fdf133de65c1129f2711f7be1efc.jpg" alt="Travel">
+        <div class="caption">Temple Gopuram</div>
+        </div>
+        <div class="gallery-item" data-category="travel">
+
+            <img src="https://i.pinimg.com/736x/a3/5c/01/a35c01618b4d48a93399bc487b11b00b.jpg" alt="Travel">
+        <div class="caption">India Gate, Delhi</div>
+        </div>
+
+
+        <div class="gallery-item" data-category="animals">
+            <img src="https://i.pinimg.com/1200x/e7/fb/2f/e7fb2fe37e5bccb1da7e2fcc79c48747.jpg" alt="Animals">
+        <div class="caption">Bengal Tiger</div>
+        </div>
+        <div class="gallery-item" data-category="animals">
+
+            <img src="https://i.pinimg.com/736x/46/83/6b/46836bb8c936c0b512a89426e1c22383.jpg" alt="Animals">
+        <div class="caption">Playful Monkey</div>
+        </div>
+        <div class="gallery-item" data-category="animals">
+
+            <img src="https://i.pinimg.com/736x/1c/a1/7c/1ca17c0f493d87195ebbb13281c59189.jpg" alt="Animals">
+        <div class="caption">Cute panda</div>
+        </div>
+        <div class="gallery-item" data-category="animals">
+
+            <img src="https://i.pinimg.com/736x/5b/ec/46/5bec4601b984458a04eb53526f1e392f.jpg" alt="Animals">
+        <div class="caption">Beautiful Deer</div>
+        </div>
+        <div class="gallery-item" data-category="animals">
+
+            <img src="https://i.pinimg.com/736x/d1/9a/04/d19a042fc73e2fd999e7d3a41aed7caa.jpg" alt="Animals">
+       <div class="caption">Cute Puppy</div>
+        </div>
+
+
+    </main>
+
+    <div class="buttons">
+        <button id="prev">Previous</button>
+        <button id="next">Next</button>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="close-btn">&times;</span>
+        <img id="lightbox-img" src="https://i.pinimg.com/736x/f3/98/c9/f398c930f8fbbfe6609930bf2b5681d2.jpg"
+            alt="Preview">
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
